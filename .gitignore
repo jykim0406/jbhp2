@@ -1,0 +1,15 @@
+# 회사 내부 자료 원본
+*.pptx
+*.ppt
+*.xlsx
+*.docx
+
+# 로컬 도구 설정
+.claude/
+
+# OS / 편집기
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
